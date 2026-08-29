@@ -5,7 +5,7 @@ A multiplayer farming-simulation game inspired by **Stardew Valley**, built with
 The project started from the [gdx-liftoff](https://github.com/libgdx/gdx-liftoff) template and evolved through three phases: a terminal-based core game, a full graphical single-player experience, and finally a **real-time online multiplayer** game built on a Client-Server architecture.
 
 <p align="center">
-  <img src="assets/readme/gameplay.gif" alt="Gameplay Preview" width="700"/>
+  <img src="3.gif" alt="Gameplay Preview" width="700"/>
 </p>
 
 ---
