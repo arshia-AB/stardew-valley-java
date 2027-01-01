@@ -57,7 +57,7 @@ Players manage their own farm: planting and harvesting crops, raising animals, f
 
 | Component | Technology |
 |---|---|
-| Language | Java (JDK 21 or newer) |
+| Language | Java (JDK 23 (the source level in [build.gradle](build.gradle))) |
 | Game framework | [libGDX](https://libgdx.com/) |
 | Desktop backend | LWJGL3 |
 | Build tool | Gradle (wrapper included, no separate installation needed) |
@@ -83,13 +83,20 @@ The project follows the standard [gdx-liftoff](https://github.com/libgdx/gdx-lif
 - No need to install Gradle separately — the Gradle wrapper (`gradlew` / `gradlew.bat`) is included in the repository.
 
 ### Clone the repository
-Clone the repository to your machine using Git, then move into the project folder before running any Gradle commands.
+This is a fork of a [Sharif team project](https://github.com/advanced-programming-sut-2025/advanced-programming-phase-1-group-55). To work with this copy, use the following commands.
+
+```bash
+git clone https://github.com/arshia-AB/stardew-valley-java.git
+cd stardew-valley-java
+```
 
 ### Running the game
 Start the desktop client with:
 ```bash
-./gradlew lwjgl3:run
+sh gradlew lwjgl3:run
 ```
+On Windows, use `gradlew.bat lwjgl3:run` from Command Prompt. The first build needs network access for dependencies.
+
 This launches the game window. Since this is a networked multiplayer game, hosting or joining a session (starting/connecting to the server) is done from within the game's own menus once it's running, rather than through a separate Gradle task.
 
 ### Useful Gradle tasks
